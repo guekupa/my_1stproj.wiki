@@ -10,7 +10,7 @@ Tja und Weihnachten verändert sich ja für viele immer mehr **nur** zum Fest de
 
 Um dem ein bischen entgegenzuwirken haben wir, meine Frau und ich, uns fest vorgenommen:
 
-** Diesmal schenken wir uns gegenseitig nichts.**
+**Diesmal schenken wir uns gegenseitig nichts.**
 
 Für die Enkel und die Kinder JA, aber für uns, NEIN dieses Jahr wirklich gar BICHTS.
 
